@@ -1,0 +1,11 @@
+.git
+.github
+node_modules
+.env
+.env.*
+.local
+coverage
+dist
+release
+tests
+reportes-seguridad
